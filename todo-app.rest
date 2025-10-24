@@ -1,0 +1,48 @@
+### GET /
+GET http://localhost:5000
+
+### POST /auth/register
+POST http://localhost:5000/auth/register
+content-type: application/json
+
+{
+    "username": "Arp2354ita@gmail.com",
+    "password": "Arpit@12334"
+}
+### POST /auth/login
+POST http://localhost:5000/auth/login
+content-type: application/json
+
+{
+    "username": "Arpit@gmail.com",
+    "password": "Arpit@1234"
+}
+
+### GET /todos
+GET http://localhost:5000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNzYxMTYxNjQyLCJleHAiOjE3NjEyNDgwNDJ9.KjKiBPzYLcW1pMDtcXu4H14q4mWB6XiSlaqVONDpRu0
+
+
+### GET /todos
+
+POST http://localhost:5000/todos
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNzYxMTYxNjQyLCJleHAiOjE3NjEyNDgwNDJ9.KjKiBPzYLcW1pMDtcXu4H14q4mWB6XiSlaqVONDpRu0
+
+{
+    "task": "Learn JWT Authentication"
+}
+
+### Update /todos
+PUT http://localhost:5000/todos/2
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYxMTU1MDMwLCJleHAiOjE3NjEyNDE0MzB9.10rLRG1oO0iftN5yH4s7Z4mYbRyim-SKpziOQQM7lQk
+
+{
+    "completed": 1
+}
+
+### DELETE /todos
+DELETE http://localhost:5000/todos/7
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNzYxMTYxNjQyLCJleHAiOjE3NjEyNDgwNDJ9.KjKiBPzYLcW1pMDtcXu4H14q4mWB6XiSlaqVONDpRu0
+
